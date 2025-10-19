@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3 uid="uid://clmeou8q5jwew"]
+
+[ext_resource type="Shader" uid="uid://dk44m4d81nyf0" path="res://outline_shader.gdshader" id="1_7rhdr"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_7rhdr")
+shader_parameter/albedo_color = Color(0.8732806, 0.6920382, 1.1551381e-06, 1)
+shader_parameter/outline_width = 0.030000001425
+shader_parameter/outline_opacity = 1.0
+shader_parameter/outline_shadow_amount = 0.4499999899416
+shader_parameter/spec_strength = 0.0
+shader_parameter/spec_size = 0.05000000074506
