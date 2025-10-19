@@ -5,7 +5,7 @@
 [resource]
 render_priority = 0
 shader = ExtResource("1_7rhdr")
-shader_parameter/albedo_color = Color(0.8732806, 0.6920382, 1.1551381e-06, 1)
+shader_parameter/albedo_color = Color(0.8745098, 0.6901961, 0, 1)
 shader_parameter/outline_width = 0.030000001425
 shader_parameter/outline_opacity = 1.0
 shader_parameter/outline_shadow_amount = 0.4499999899416
